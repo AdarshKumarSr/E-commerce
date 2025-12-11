@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# env files (never push secrets)
+.env
+.env.local
+.env.*.local
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# debugging
+npm-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# dist OR build output (if using Babel / TS)
+dist/
+build/
